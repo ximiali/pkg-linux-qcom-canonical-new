@@ -147,6 +147,12 @@ CONFIG_SYSFB_SIMPLEFB                           note<'LP: #1965303'>
 CONFIG_TOUCHSCREEN_APPLE_Z2                     policy<{'arm64': '-'}>
 CONFIG_TOUCHSCREEN_APPLE_Z2                     note<'TODO: update note'>
 
+CONFIG_IMA_INIT_LATE_SYNC                       policy<{'arm64': 'y'}>
+CONFIG_IMA_INIT_LATE_SYNC                       note<'TODO: update note'>
+
+CONFIG_SPI_QCOM_GENI                            policy<{'arm64': 'y'}>
+CONFIG_SPI_QCOM_GENI                            note<'TODO: update note'>
+
 
 # ---- Annotations without notes ----
 
